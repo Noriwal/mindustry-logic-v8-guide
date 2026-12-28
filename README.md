@@ -4,6 +4,8 @@ Repositório para organizar os controladores MLog, registrar como foram testados
 
 ## Comece por aqui
 
+- [Guia de lógica auditado](docs/guide.md) — sintaxe conferida contra o código do jogo; substitui o guia histórico
+- [Auditoria do guia histórico](docs/legacy-guide-audit.md) — erros encontrados, seção por seção
 - [Controladores e estado de cada programa](controllers/README.md)
 - [Procedimento de validação](docs/validation.md)
 - [Mindustry Tool Logic Editor e outras referências do site](docs/mindustry-tool.md)
